@@ -1,5 +1,5 @@
 """
-Real-Time Exercise Form Evaluation — Main Application (Stage 3)
+Real-Time Workout Form Analysis — Main Application (Stage 3)
 
 Captures webcam feed, detects pose, evaluates bicep curl form using
 hybrid analysis, and provides real-time explainable feedback.

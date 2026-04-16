@@ -1,13 +1,10 @@
-# How to Run: Real-Time Exercise Form Evaluation
+# How to Run: Real-Time Workout Form Analysis
 
 This document outlines the step-by-step process required to setup, generate data, train the machine learning model, and launch the real-time bicep curl evaluator OpenCV application on macOS.
 
 ## Assumptions
 * You are operating on a Unix-based shell (macOS/Terminal).
 * You already have Python 3.9+ and `pip` installed.
-* Your current working directory is `/Users/rudrakshpandey/.gemini/antigravity/scratch/exercise_form_eval`
-
----
 
 ## Step 1: Install Dependencies
 The application requires several major modules including OpenCV, generic NumPy manipulation tools, localized models via scikit-learn, and **specifically MediaPipe version 0.10.14** (to ensure legacy `mp.solutions` API is preserved). 

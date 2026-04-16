@@ -1,4 +1,4 @@
-# Real-Time Exercise Form Evaluation Using Computer Vision and Machine Learning
+# Real-Time Workout Form Analysis Using Computer Vision and Machine Learning
 
 **A proof of concept showing Bicep Curl Form Analysis using Computer Vision, Hybrid Analysis & Explainable Feedback**
 
@@ -19,7 +19,7 @@ Since the initial conception, the project has evolved to include several robust 
 ## Architecture Flow
 
 ```
-exercise_form_eval/
+Real-Time Workout Form Analysis Using Computer Vision and Machine Learning/
 ├── modules/
 │   ├── pose_module.py          # MediaPipe Pose wrapper with dynamic arm detection
 │   ├── feature_module.py       # Computes angles & temporal rolling buffer stats
